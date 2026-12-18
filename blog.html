@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light only" />
+  <meta name="darkreader-lock" />
+  <title>Blog | S2 Classes — Class 9 &amp; 10 Mathematics &amp; Science Study Guides</title>
+  <meta
+    name="description"
+    content="Study guides, concept tips, and exam strategies for Class 9 and Class 10 Mathematics and Science from S2 Classes."
+  />
+  <meta property="og:title" content="S2 Classes Blog | Learn, Apply, Succeed" />
+  <meta
+    property="og:description"
+    content="Practical Mathematics &amp; Science study articles for Class 9 and Class 10 students."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/s2-logo.jpg" />
+  <link rel="icon" type="image/jpeg" href="assets/images/s2-logo.jpg" />
+  <link rel="apple-touch-icon" href="assets/images/s2-logo.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css?v=16" />
+</head>
+<body>
+  <!-- =========================================================
+       STICKY NAVIGATION BAR
+  ========================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html#home" class="brand-logo" aria-label="S2 Classes Home">
+        <span class="brand-mark">
+          <img src="assets/images/s2-logo.jpg" alt="S2 Classes Logo" class="brand-logo-img" />
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">S2 CLASSES</span>
+          <span class="brand-sub">Learn, Apply, Succeed</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html#home" class="nav-link">Home</a>
+        <a href="index.html#courses" class="nav-link">Programs</a>
+        <a href="index.html#why-s2" class="nav-link">Why S2</a>
+        <a href="index.html#resources" class="nav-link">Resources</a>
+        <a href="blog.html" class="nav-link active">Blog</a>
+        <a href="index.html#enquiry" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="index.html#enquiry" class="btn btn-primary btn-sm nav-cta">Talk to Us</a>
+        <button
+          type="button"
+          class="hamburger-btn"
+          id="hamburgerBtn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <div class="container mobile-menu-inner">
+        <a href="index.html#home" class="mobile-link">Home</a>
+        <a href="index.html#courses" class="mobile-link">Programs</a>
+        <a href="index.html#resources" class="mobile-link">Notes &amp; Assignments</a>
+        <a href="blog.html" class="mobile-link">Blog</a>
+        <a href="index.html#enquiry" class="mobile-link">Contact</a>
+        <a href="index.html#enquiry" class="btn btn-primary mobile-cta">Enquire Now</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <!-- =========================================================
+         BLOG PAGE HEADER & FILTERS
+    ========================================================== -->
+    <section class="section blog-page-sec">
+      <div class="container">
+        <div class="blog-page-head">
+          <span class="section-kicker">S2 Classes Blog</span>
+          <h1 class="section-title">Mathematics &amp; Science Study Guides</h1>
+          <p class="section-subtitle">
+            Concept breakdowns, exam-writing methods, and structured preparation tips for Class 9 and Class 10 students.
+          </p>
+        </div>
+
+        <!-- Search & Category Filter Bar -->
+        <div class="blog-toolbar">
+          <div class="filter-group" role="group" aria-label="Filter articles by category" id="blogCategoryFilters">
+            <button type="button" class="filter-pill active" data-blog-cat="all">All Articles</button>
+            <button type="button" class="filter-pill" data-blog-cat="Mathematics">Mathematics</button>
+            <button type="button" class="filter-pill" data-blog-cat="Science">Science</button>
+            <button type="button" class="filter-pill" data-blog-cat="Exam Strategy">Exam Strategy</button>
+          </div>
+
+          <div class="blog-search-wrap">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input
+              type="search"
+              id="blogSearchInput"
+              placeholder="Search topics (e.g., Trigonometry, Optics)..."
+              aria-label="Search blog articles"
+            />
+          </div>
+        </div>
+
+        <!-- All Blog Posts Grid -->
+        <div class="blog-grid" id="allBlogsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       BLOG ARTICLE READER MODAL
+  ========================================================== -->
+  <div class="blog-modal" id="blogReaderModal" role="dialog" aria-modal="true" aria-labelledby="modalBlogTitle" hidden>
+    <div class="blog-modal-backdrop" id="blogModalBackdrop"></div>
+    <div class="blog-modal-dialog">
+      <button type="button" class="blog-modal-close" id="blogModalClose" aria-label="Close article">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+      <div class="blog-modal-media">
+        <img src="" alt="" id="modalBlogImg" />
+      </div>
+      <div class="blog-modal-content">
+        <div class="blog-card-meta">
+          <span class="resource-pill" id="modalBlogCategory"></span>
+          <span class="resource-type-pill" id="modalBlogClass"></span>
+          <span class="blog-read-time" id="modalBlogReadTime"></span>
+        </div>
+        <h2 id="modalBlogTitle"></h2>
+        <div class="blog-modal-body" id="modalBlogBody"></div>
+        <div class="blog-modal-footer">
+          <a href="index.html#enquiry" class="btn btn-primary btn-sm">Enquire for Coaching</a>
+          <button type="button" class="btn btn-secondary btn-sm" id="blogModalDoneBtn">Back to Articles</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html#home" class="brand-logo brand-logo-footer" aria-label="S2 Classes">
+            <span class="brand-mark">
+              <img src="assets/images/s2-logo.jpg" alt="S2 Classes Logo" class="brand-logo-img brand-logo-img-lg" />
+            </span>
+            <span class="brand-text">
+              <span class="brand-name brand-name-light">S2 CLASSES</span>
+              <span class="brand-sub brand-sub-light">Learn, Apply, Succeed</span>
+            </span>
+          </a>
+          <p class="footer-desc" data-brand-desc>
+            A dedicated coaching institute helping Class 9 and Class 10 students master Mathematics and Science with conceptual clarity and structured preparation.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#about">About Us</a></li>
+            <li><a href="index.html#why-s2">Why S2 Classes</a></li>
+            <li><a href="index.html#resources">Notes &amp; Assignments</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="index.html#enquiry">Enquire Now</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Courses</h4>
+          <ul>
+            <li><a href="index.html#courses">Class 9 Coaching</a></li>
+            <li><a href="index.html#courses">Class 10 Coaching</a></li>
+            <li><a href="index.html#courses">Mathematics</a></li>
+            <li><a href="index.html#courses">Science</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul class="footer-contact-list">
+            <li>
+              <a href="https://www.instagram.com/s2classes/" target="_blank" rel="noopener noreferrer" class="footer-ig-link" data-ig-link>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                <span>Instagram (<span data-ig-handle>@s2classes</span>)</span>
+              </a>
+            </li>
+            <li id="footerPhoneItem">
+              <span class="footer-placeholder">Phone: Contact number — to be updated</span>
+            </li>
+            <li id="footerAddressItem">
+              <span class="footer-placeholder">Address: Institute address — to be updated</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-tagline" data-brand-tagline>Strong Concepts. Confident Students. Brighter Futures.</p>
+        <p class="footer-copy">&copy; <span id="currentYear"></span> S2 Classes. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js?v=16"></script>
+  <script src="js/main.js?v=16"></script>
+</body>
+</html>

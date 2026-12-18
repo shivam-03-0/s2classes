@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light only" />
+  <meta name="darkreader-lock" />
+  <title>S2 Classes | Class 9 &amp; 10 Mathematics &amp; Science Coaching</title>
+  <meta
+    name="description"
+    content="S2 Classes provides focused coaching in Mathematics and Science for Class 9 and Class 10 students through conceptual clarity, structured learning, and dedicated academic preparation."
+  />
+  <meta property="og:title" content="S2 Classes | Building Strong Concepts. Creating Brighter Futures." />
+  <meta
+    property="og:description"
+    content="Master Mathematics and Science with structured learning, conceptual clarity, and focused preparation for Classes 9th &amp; 10th."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/s2-logo.jpg" />
+  <link rel="icon" type="image/jpeg" href="assets/images/s2-logo.jpg" />
+  <link rel="apple-touch-icon" href="assets/images/s2-logo.jpg" />
+
+  <!-- Modern Typography: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css?v=16" />
+</head>
+<body>
+  <!-- =========================================================
+       SECTION 1: STICKY NAVIGATION BAR
+  ========================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#home" class="brand-logo" aria-label="S2 Classes Home">
+        <span class="brand-mark">
+          <img src="assets/images/s2-logo.jpg" alt="S2 Classes Logo" class="brand-logo-img" />
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">S2 CLASSES</span>
+          <span class="brand-sub">Learn, Apply, Succeed</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#courses" class="nav-link">Programs</a>
+        <a href="#why-s2" class="nav-link">Why S2</a>
+        <a href="#resources" class="nav-link">Resources</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="#enquiry" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#enquiry" class="btn btn-primary btn-sm nav-cta">Talk to Us</a>
+        <button
+          type="button"
+          class="hamburger-btn"
+          id="hamburgerBtn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Responsive Drawer -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <div class="container mobile-menu-inner">
+        <a href="#home" class="mobile-link">Home</a>
+        <a href="#about" class="mobile-link">About Us</a>
+        <a href="#courses" class="mobile-link">Courses</a>
+        <a href="#toppers" class="mobile-link">Toppers</a>
+        <a href="#resources" class="mobile-link">Notes &amp; Assignments</a>
+        <a href="blog.html" class="mobile-link">Blog</a>
+        <a href="#alumni" class="mobile-link">Alumni</a>
+        <a href="#enquiry" class="mobile-link">Contact</a>
+        <a href="#enquiry" class="btn btn-primary mobile-cta">Enquire Now</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <!-- =========================================================
+         SECTION 2: HERO PURE IMAGE BANNER SLIDER (FULL-BLEED)
+    ========================================================== -->
+    <section class="hero-banner-only" id="home" aria-roledescription="carousel" aria-label="S2 Classes Toppers Banner Slider">
+      <div class="hero-banner-full" id="toppers">
+        <div class="hero-banner-frame" id="heroBannerFrame">
+          <div class="hero-banner-track" id="heroBgSlides"></div>
+
+          <button type="button" class="banner-arrow banner-arrow-prev" id="topperPrevBtn" aria-label="Previous banner">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+          <button type="button" class="banner-arrow banner-arrow-next" id="topperNextBtn" aria-label="Next banner">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+
+          <div class="slider-dots hero-banner-dots" id="topperDots" aria-label="Banner pagination"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Institutional Quick Navigation Bar -->
+    <nav class="quick-strip" aria-label="Program Quick Links">
+      <div class="container quick-strip-grid">
+        <a href="#courses" class="quick-strip-item" data-preselect-class="9th">
+          <span class="qs-label">Class 9 Coaching</span>
+          <span class="qs-sub">Mathematics &amp; Science Foundation</span>
+        </a>
+        <a href="#courses" class="quick-strip-item" data-preselect-class="10th">
+          <span class="qs-label">Class 10 Coaching</span>
+          <span class="qs-sub">Board Examination Preparation</span>
+        </a>
+        <a href="#resources" class="quick-strip-item">
+          <span class="qs-label">Study Material</span>
+          <span class="qs-sub">Download Notes &amp; Assignments</span>
+        </a>
+        <a href="#enquiry" class="quick-strip-item quick-strip-cta">
+          <span class="qs-label">Admissions Enquiry &rarr;</span>
+          <span class="qs-sub">Connect with S2 Classes</span>
+        </a>
+      </div>
+    </nav>
+
+    <!-- =========================================================
+         SECTION 3: INTRODUCTION / ABOUT
+    ========================================================== -->
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <!-- Left Photo -->
+        <div class="about-media">
+          <div class="about-photo-wrap">
+            <img
+              src="assets/images/about-classroom.jpg"
+              alt="S2 Classes focused classroom teaching Mathematics and Science"
+              class="about-photo"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <!-- Right Text & Principles -->
+        <div class="about-content">
+          <span class="section-kicker">About S2 Classes</span>
+          <h2 class="section-title">Education That Builds Strong Foundations</h2>
+          <p class="about-lead">
+            S2 Classes is a focused coaching institute helping Class 9 and Class 10 students build genuine clarity in Mathematics and Science through structured academic preparation.
+          </p>
+          <p class="about-desc">
+            Instead of surface-level memorization, our approach emphasizes logical reasoning, concept-by-concept progression, and steady problem practice so students feel confident in school and board examinations.
+          </p>
+
+          <div class="principles-list" id="principlesList">
+            <article class="principle-row">
+              <div class="principle-num">01</div>
+              <div>
+                <h3>Conceptual Understanding</h3>
+                <p>Every topic is taught from first principles so students understand the reasoning behind every formula and scientific law.</p>
+              </div>
+            </article>
+
+            <article class="principle-row">
+              <div class="principle-num">02</div>
+              <div>
+                <h3>Structured Learning</h3>
+                <p>Step-by-step chapter progression bridges foundational concepts smoothly into advanced applications.</p>
+              </div>
+            </article>
+
+            <article class="principle-row">
+              <div class="principle-num">03</div>
+              <div>
+                <h3>Focused Academic Preparation</h3>
+                <p>Targeted alignment with Class 9 and Class 10 Mathematics and Science syllabi for sustained exam readiness.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: OUR COURSES
+    ========================================================== -->
+    <section class="section courses section-surface" id="courses">
+      <div class="container">
+        <div class="section-head-split">
+          <div>
+            <span class="section-kicker">Our Programs</span>
+            <h2 class="section-title">Learn Better. Score Better.</h2>
+            <p class="section-subtitle">
+              Specialized Mathematics and Science coaching designed specifically for Class 9 and Class 10.
+            </p>
+          </div>
+
+          <div class="program-tabs" role="tablist" aria-label="Filter Coaching Programs" id="programTabs">
+            <button type="button" class="tab-pill active" role="tab" aria-selected="true" data-program-filter="all">All Programs</button>
+            <button type="button" class="tab-pill" role="tab" aria-selected="false" data-program-filter="9th">Class 9</button>
+            <button type="button" class="tab-pill" role="tab" aria-selected="false" data-program-filter="10th">Class 10</button>
+          </div>
+        </div>
+
+        <div class="courses-grid" id="coursesGrid">
+          <!-- CARD 1: CLASS 9 -->
+          <article class="course-card course-card-light" data-program-card="9th">
+            <div class="course-card-top">
+              <div class="course-meta">
+                <span class="course-tag">Foundation Stage</span>
+                <span class="course-big-num" aria-hidden="true">09</span>
+              </div>
+              <h3 class="course-title">Class 9 Coaching</h3>
+              <p class="course-desc">
+                Build a strong academic foundation with clear explanations, practical understanding, and regular practice.
+              </p>
+
+              <div class="subject-pills" aria-label="Subjects included">
+                <span class="subject-pill">Mathematics</span>
+                <span class="subject-pill">Science</span>
+              </div>
+
+              <ul class="course-points">
+                <li>Core Geometry, Algebra &amp; Number Systems clarity</li>
+                <li>Foundational Physics, Chemistry &amp; Biology principles</li>
+                <li>Structured topic worksheets &amp; regular doubt resolution</li>
+              </ul>
+            </div>
+
+            <div class="course-card-footer">
+              <button type="button" class="btn btn-primary btn-block course-enquire-btn" data-class="9th">
+                <span>Enquire for Class 9</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- CARD 2: CLASS 10 -->
+          <article class="course-card course-card-blue" data-program-card="10th">
+            <div class="course-card-top">
+              <div class="course-meta">
+                <span class="course-tag course-tag-blue">Board Preparation</span>
+                <span class="course-big-num" aria-hidden="true">10</span>
+              </div>
+              <h3 class="course-title">Class 10 Coaching</h3>
+              <p class="course-desc">
+                Strengthen concepts and prepare effectively for board examinations through structured academic learning.
+              </p>
+
+              <div class="subject-pills" aria-label="Subjects included">
+                <span class="subject-pill subject-pill-dark">Mathematics</span>
+                <span class="subject-pill subject-pill-dark">Science</span>
+              </div>
+
+              <ul class="course-points">
+                <li>Trigonometry, Quadratics &amp; Coordinate Geometry mastery</li>
+                <li>Optics, Electricity, Chemical Equations &amp; Life Processes</li>
+                <li>Exam-oriented problem practice &amp; systematic revision</li>
+              </ul>
+            </div>
+
+            <div class="course-card-footer">
+              <button type="button" class="btn btn-primary btn-block course-enquire-btn" data-class="10th">
+                <span>Enquire for Class 10</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 5: WHY CHOOSE S2 CLASSES? (ARCHITECTURAL MATRIX)
+    ========================================================== -->
+    <section class="section why-s2" id="why-s2">
+      <div class="container">
+        <div class="section-header section-header-left">
+          <span class="section-kicker">Why S2 Classes</span>
+          <h2 class="section-title">More Than Just Learning. Understanding.</h2>
+          <p class="section-subtitle">
+            A disciplined academic ecosystem focused exclusively on the subjects and classes that shape a student's core analytical confidence.
+          </p>
+        </div>
+
+        <div class="why-matrix">
+          <article class="why-cell">
+            <div class="why-card-head">
+              <span class="why-num">01</span>
+              <span class="why-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+              </span>
+            </div>
+            <h3>Concept-Based Teaching</h3>
+            <p>Understand the logic behind every concept.</p>
+          </article>
+
+          <article class="why-cell">
+            <div class="why-card-head">
+              <span class="why-num">02</span>
+              <span class="why-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1"/><path d="M20.2 20.2c2.04-2.03.02-7.36-4.5-11.9-4.54-4.52-9.87-6.54-11.9-4.5-2.04 2.03-.02 7.36 4.5 11.9 4.54 4.52 9.87 6.54 11.9 4.5Z"/><path d="M15.7 15.7c4.52-4.54 6.54-9.87 4.5-11.9-2.03-2.04-7.36-.02-11.9 4.5-4.52 4.54-6.54 9.87-4.5 11.9 2.03 2.04 7.36.02 11.9-4.5Z"/></svg>
+              </span>
+            </div>
+            <h3>Mathematics &amp; Science Focus</h3>
+            <p>Dedicated academic attention to two core subjects.</p>
+          </article>
+
+          <article class="why-cell">
+            <div class="why-card-head">
+              <span class="why-num">03</span>
+              <span class="why-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+              </span>
+            </div>
+            <h3>Regular Practice</h3>
+            <p>Build confidence through consistent problem-solving.</p>
+          </article>
+
+          <article class="why-cell">
+            <div class="why-card-head">
+              <span class="why-num">04</span>
+              <span class="why-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+              </span>
+            </div>
+            <h3>Academic Preparation</h3>
+            <p>Develop the knowledge and skills needed for school examinations.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 6: LEARNING EXPERIENCE (CLEAN EDITORIAL STRIP)
+    ========================================================== -->
+    <section class="section experience section-surface" id="experience">
+      <div class="container">
+        <div class="section-header section-header-left">
+          <span class="section-kicker">Learning Experience</span>
+          <h2 class="section-title">Every Concept Matters.</h2>
+          <p class="section-subtitle">
+            From visual first-principles explanations to deliberate daily practice, every session builds lasting academic clarity.
+          </p>
+        </div>
+
+        <div class="editorial-strip">
+          <article class="editorial-item">
+            <div class="editorial-media">
+              <img
+                src="assets/images/exp-understand.jpg"
+                alt="Science and mathematics study notes with neat diagrams"
+                loading="lazy"
+              />
+            </div>
+            <div class="editorial-body">
+              <span class="editorial-step">01 — Clarity</span>
+              <h3>Understand the Concept</h3>
+              <p>
+                Structured explanations connect scientific diagrams, equations, and logical derivations so students know both how and why a solution works.
+              </p>
+            </div>
+          </article>
+
+          <article class="editorial-item">
+            <div class="editorial-media">
+              <img
+                src="assets/images/exp-practice.jpg"
+                alt="Mathematics practice notebook with geometry instruments"
+                loading="lazy"
+              />
+            </div>
+            <div class="editorial-body">
+              <span class="editorial-step">02 — Application</span>
+              <h3>Practice the Problems</h3>
+              <p>
+                Guided problem sets reinforce algebraic accuracy, geometric reasoning, and numerical fluency across chapters.
+              </p>
+            </div>
+          </article>
+
+          <article class="editorial-item">
+            <div class="editorial-media">
+              <img
+                src="assets/images/exp-confidence.jpg"
+                alt="Confident high school student reviewing study notes"
+                loading="lazy"
+              />
+            </div>
+            <div class="editorial-body">
+              <span class="editorial-step">03 — Readiness</span>
+              <h3>Build Your Confidence</h3>
+              <p>
+                Regular revision and concept mastery help Class 9 and Class 10 students walk into examinations calm and prepared.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 6B: ASSIGNMENTS & STUDY NOTES
+    ========================================================== -->
+    <section class="section resources-sec" id="resources">
+      <div class="container">
+        <div class="section-head-split">
+          <div>
+            <span class="section-kicker">Study Resources</span>
+            <h2 class="section-title" id="resourcesHeading">Assignments &amp; Study Notes</h2>
+            <p class="section-subtitle" id="resourcesSubheading">
+              Structured chapter-wise concept notes and practice assignments tailored for Class 9 and Class 10 Mathematics &amp; Science.
+            </p>
+          </div>
+        </div>
+
+        <!-- Filter Controls -->
+        <div class="resource-filters" aria-label="Filter study notes and assignments">
+          <div class="filter-group" role="group" aria-label="Filter by class">
+            <button type="button" class="filter-pill active" data-filter-class="all">All Classes</button>
+            <button type="button" class="filter-pill" data-filter-class="9th">Class 9</button>
+            <button type="button" class="filter-pill" data-filter-class="10th">Class 10</button>
+          </div>
+          <div class="filter-group" role="group" aria-label="Filter by subject">
+            <button type="button" class="filter-pill active" data-filter-subject="all">All Subjects</button>
+            <button type="button" class="filter-pill" data-filter-subject="Mathematics">Mathematics</button>
+            <button type="button" class="filter-pill" data-filter-subject="Science">Science</button>
+          </div>
+          <div class="filter-group" role="group" aria-label="Filter by material type">
+            <button type="button" class="filter-pill active" data-filter-type="all">All</button>
+            <button type="button" class="filter-pill" data-filter-type="Study Notes">Notes</button>
+            <button type="button" class="filter-pill" data-filter-type="Assignment">Assignments</button>
+          </div>
+        </div>
+
+        <div class="resources-grid" id="resourcesGrid"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 6C: WHAT OUR ALUMNI SAY
+    ========================================================== -->
+    <section class="section alumni-sec section-surface" id="alumni">
+      <div class="container">
+        <div class="section-header section-header-left">
+          <span class="section-kicker">Student Voices</span>
+          <h2 class="section-title" id="alumniHeading">What Our Alumni Say</h2>
+          <p class="section-subtitle" id="alumniSubheading">
+            Feedback from S2 Classes students and parents.
+          </p>
+        </div>
+
+        <div class="alumni-grid" id="alumniGrid"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 7: INSTAGRAM SECTION
+    ========================================================== -->
+    <section class="section instagram-sec" id="instagram">
+      <div class="container">
+        <div class="ig-header">
+          <div>
+            <span class="section-kicker"><span data-ig-handle>@s2classes</span> on Instagram</span>
+            <h2 class="section-title">Stay Connected With S2 Classes</h2>
+            <p class="section-subtitle">
+              Explore our official Instagram channel for Mathematics &amp; Science learning updates and institute highlights.
+            </p>
+          </div>
+          <a
+            href="https://www.instagram.com/s2classes/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+            data-ig-link
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+            <span>Follow Us on Instagram</span>
+          </a>
+        </div>
+
+        <div class="ig-grid" id="instagramGrid">
+          <a href="https://www.instagram.com/s2classes/" target="_blank" rel="noopener noreferrer" class="ig-tile" data-ig-link>
+            <div class="ig-tile-top">
+              <span class="ig-tag">Mathematics</span>
+              <span class="ig-arrow" aria-hidden="true">↗</span>
+            </div>
+            <div class="ig-symbol" aria-hidden="true">a² + b² = c²</div>
+            <div class="ig-tile-bottom">
+              <h3>Concept Clarity First</h3>
+              <p>Logical breakdown of core Class 9 &amp; 10 theorems.</p>
+            </div>
+          </a>
+
+          <a href="https://www.instagram.com/s2classes/" target="_blank" rel="noopener noreferrer" class="ig-tile" data-ig-link>
+            <div class="ig-tile-top">
+              <span class="ig-tag">Science</span>
+              <span class="ig-arrow" aria-hidden="true">↗</span>
+            </div>
+            <div class="ig-symbol" aria-hidden="true">H₂O • CO₂</div>
+            <div class="ig-tile-bottom">
+              <h3>Physics &amp; Chemistry Visuals</h3>
+              <p>Connecting formulas and reactions to clear understanding.</p>
+            </div>
+          </a>
+
+          <a href="https://www.instagram.com/s2classes/" target="_blank" rel="noopener noreferrer" class="ig-tile" data-ig-link>
+            <div class="ig-tile-top">
+              <span class="ig-tag">Class 9</span>
+              <span class="ig-arrow" aria-hidden="true">↗</span>
+            </div>
+            <div class="ig-symbol" aria-hidden="true">09</div>
+            <div class="ig-tile-bottom">
+              <h3>Strong Academic Roots</h3>
+              <p>Building essential problem-solving habits early.</p>
+            </div>
+          </a>
+
+          <a href="https://www.instagram.com/s2classes/" target="_blank" rel="noopener noreferrer" class="ig-tile" data-ig-link>
+            <div class="ig-tile-top">
+              <span class="ig-tag">Class 10</span>
+              <span class="ig-arrow" aria-hidden="true">↗</span>
+            </div>
+            <div class="ig-symbol" aria-hidden="true">10</div>
+            <div class="ig-tile-bottom">
+              <h3>Focused Board Prep</h3>
+              <p>Structured preparation for school &amp; board exams.</p>
+            </div>
+          </a>
+
+          <a href="https://www.instagram.com/s2classes/" target="_blank" rel="noopener noreferrer" class="ig-tile" data-ig-link>
+            <div class="ig-tile-top">
+              <span class="ig-tag">Practice</span>
+              <span class="ig-arrow" aria-hidden="true">↗</span>
+            </div>
+            <div class="ig-symbol" aria-hidden="true">∑ f(x)</div>
+            <div class="ig-tile-bottom">
+              <h3>Consistent Practice</h3>
+              <p>Step-by-step exercises for steady confidence.</p>
+            </div>
+          </a>
+
+          <a href="https://www.instagram.com/s2classes/" target="_blank" rel="noopener noreferrer" class="ig-tile ig-tile-brand" data-ig-link>
+            <div class="ig-tile-top">
+              <span class="ig-tag" data-ig-handle>@s2classes</span>
+              <span class="ig-arrow" aria-hidden="true">↗</span>
+            </div>
+            <div class="ig-logo-preview">
+              <img src="assets/images/s2-logo.jpg" alt="S2 Classes Official Logo" />
+            </div>
+            <div class="ig-tile-bottom">
+              <h3>Visit Official Profile</h3>
+              <p>Open <span data-ig-handle>@s2classes</span> directly on Instagram.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 8: ENQUIRY SECTION
+    ========================================================== -->
+    <section class="section enquiry-sec section-surface" id="enquiry">
+      <div class="container enquiry-grid">
+        <!-- Left Pitch -->
+        <div class="enquiry-info">
+          <span class="section-kicker">Admissions &amp; Enquiries</span>
+          <h2 class="enquiry-title">Let's Make Learning Better.</h2>
+          <p class="enquiry-subtitle">
+            Give your child the right academic guidance for a stronger tomorrow.
+          </p>
+
+          <div class="enquiry-highlights">
+            <div class="enq-highlight">
+              <span class="enq-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              </span>
+              <div>
+                <strong>Class 9 &amp; Class 10 Batches</strong>
+                <span>Dedicated Coaching for Mathematics &amp; Science</span>
+              </div>
+            </div>
+
+            <div class="enq-highlight">
+              <span class="enq-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+              </span>
+              <div>
+                <strong>Structured Academic Guidance</strong>
+                <span>Clear curriculum roadmap shared during enquiry</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- WhatsApp Alternative Card -->
+          <div class="whatsapp-box">
+            <div>
+              <span class="wa-label">Prefer instant messaging?</span>
+              <p>Connect directly via WhatsApp with your student details.</p>
+            </div>
+            <button type="button" class="btn btn-whatsapp" id="whatsappDirectBtn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              <span>Enquire via WhatsApp</span>
+            </button>
+          </div>
+          <p class="wa-status-note" id="whatsappNote" aria-live="polite"></p>
+        </div>
+
+        <!-- Right Enquiry Form -->
+        <div class="enquiry-card">
+          <form id="enquiryForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="studentName">Student Name <span class="req">*</span></label>
+                <input
+                  type="text"
+                  id="studentName"
+                  name="studentName"
+                  placeholder="Enter student's full name"
+                  required
+                  autocomplete="name"
+                />
+                <span class="field-error" id="studentNameError"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="parentName">Parent Name <span class="req">*</span></label>
+                <input
+                  type="text"
+                  id="parentName"
+                  name="parentName"
+                  placeholder="Enter parent / guardian name"
+                  required
+                />
+                <span class="field-error" id="parentNameError"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phoneNumber">Phone Number <span class="req">*</span></label>
+                <input
+                  type="tel"
+                  id="phoneNumber"
+                  name="phoneNumber"
+                  placeholder="10-digit mobile number"
+                  required
+                  autocomplete="tel"
+                />
+                <span class="field-error" id="phoneNumberError"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="studentClass">Class <span class="req">*</span></label>
+                <select id="studentClass" name="studentClass" required>
+                  <option value="">Select Class</option>
+                  <option value="9th">Class 9th</option>
+                  <option value="10th">Class 10th</option>
+                </select>
+                <span class="field-error" id="studentClassError"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subjectChoice">Subject <span class="req">*</span></label>
+              <select id="subjectChoice" name="subjectChoice" required>
+                <option value="">Select Subject</option>
+                <option value="Mathematics">Mathematics</option>
+                <option value="Science">Science</option>
+                <option value="Both">Both (Mathematics &amp; Science)</option>
+              </select>
+              <span class="field-error" id="subjectChoiceError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message <span class="optional">(Optional)</span></label>
+              <textarea
+                id="message"
+                name="message"
+                rows="3"
+                placeholder="Share preferred batch timing or any academic questions..."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg btn-block" id="submitBtn">
+              <span class="btn-label">Submit Enquiry</span>
+              <span class="btn-spinner" aria-hidden="true"></span>
+            </button>
+
+            <!-- Live Status Feedback Area -->
+            <div class="form-feedback" id="formFeedback" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 8B: LATEST FROM OUR BLOG (ABOVE FOOTER)
+    ========================================================== -->
+    <section class="section latest-blog-sec" id="latest-blogs">
+      <div class="container">
+        <div class="ig-header">
+          <div>
+            <span class="section-kicker">Academic Insights</span>
+            <h2 class="section-title" id="latestBlogHeading">Latest From Our Blog</h2>
+            <p class="section-subtitle" id="latestBlogSubheading">
+              Practical study guides, conceptual tips, and structured preparation strategies for Class 9 and Class 10 Mathematics &amp; Science.
+            </p>
+          </div>
+          <a href="blog.html" class="btn btn-secondary">
+            <span>View All Articles</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <div class="blog-grid" id="latestBlogsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       SECTION 9: FOOTER
+  ========================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="brand-logo brand-logo-footer" aria-label="S2 Classes">
+            <span class="brand-mark">
+              <img src="assets/images/s2-logo.jpg" alt="S2 Classes Logo" class="brand-logo-img brand-logo-img-lg" />
+            </span>
+            <span class="brand-text">
+              <span class="brand-name brand-name-light">S2 CLASSES</span>
+              <span class="brand-sub brand-sub-light">Learn, Apply, Succeed</span>
+            </span>
+          </a>
+          <p class="footer-desc" data-brand-desc>
+            A dedicated coaching institute helping Class 9 and Class 10 students master Mathematics and Science with conceptual clarity and structured preparation.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#why-s2">Why S2 Classes</a></li>
+            <li><a href="#toppers">Subject Toppers</a></li>
+            <li><a href="#resources">Notes &amp; Assignments</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="#alumni">What Alumni Say</a></li>
+            <li><a href="#enquiry">Enquire Now</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Courses</h4>
+          <ul>
+            <li><a href="#courses" data-preselect-class="9th">Class 9 Coaching</a></li>
+            <li><a href="#courses" data-preselect-class="10th">Class 10 Coaching</a></li>
+            <li><a href="#courses">Mathematics</a></li>
+            <li><a href="#courses">Science</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul class="footer-contact-list">
+            <li>
+              <a href="https://www.instagram.com/s2classes/" target="_blank" rel="noopener noreferrer" class="footer-ig-link" data-ig-link>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                <span>Instagram (<span data-ig-handle>@s2classes</span>)</span>
+              </a>
+            </li>
+            <li id="footerPhoneItem">
+              <span class="footer-placeholder">Phone: Contact number — to be updated</span>
+            </li>
+            <li id="footerAddressItem">
+              <span class="footer-placeholder">Address: Institute address — to be updated</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-tagline" data-brand-tagline>Strong Concepts. Confident Students. Brighter Futures.</p>
+        <p class="footer-copy">&copy; <span id="currentYear"></span> S2 Classes. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js?v=16"></script>
+  <script src="js/main.js?v=16"></script>
+</body>
+</html>
